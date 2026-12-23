@@ -9,19 +9,23 @@ Evaluation is conducted on a 13-case benchmark from the 2024–2025 U.S. Supreme
 Court-Logic demonstrates that effective AI for complex decision-making depends less on larger models and more on **how knowledge is structured, retrieved, and applied**. The project offers a scalable blueprint for building explainable, debate-driven AI systems capable of producing decision-grade reasoning in law and beyond.
 
 <p align="center">
-  <a href="https://peterliu973.github.io/court-logic/">
+  <a href="https://court-logic.onrender.com/">
     <img src="banner_ds210.jpg">
   </a>
 </p>
 
 ## Links
 
+- **[View the Live Application →](https://court-logic.onrender.com/)** — Experience Court-Logic in action
 - **[Visit the Project Site →](https://peterliu973.github.io/court-logic/)** — Overview, architecture, and setup for Court-Logic
 - **[Read the Full Project Report →](https://peterliu973.github.io/court-logic/ui/report.html)** — Detailed analysis and findings
+- **[Explore the Knowledge Graph →](https://court-logic.onrender.com/knowledge-graph)** — Interactive visualization of legal relationships and precedents
 - **[View the Source Code →](https://github.com/peterliu973/court-logic)** — Full code on GitHub
 
 <p align="center">
-  <img src="knowledge_graph.png" alt="GraphRAG Knowledge Graph Visualization">
+  <a href="https://court-logic.onrender.com/knowledge-graph">
+    <img src="knowledge_graph.png" alt="GraphRAG Knowledge Graph Visualization">
+  </a>
 </p>
 
 <p align="center">
