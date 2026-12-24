@@ -66,6 +66,44 @@ body {
   text-decoration: none;
 }
 
+/* On project pages, a clear way back to the home page (part of the same link) */
+.markdown-body > h1:first-child a::after {
+  content: "\2190  All projects";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 4px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--california-gold);
+  border: 1px solid rgba(253, 181, 21, 0.6);
+  border-radius: 999px;
+}
+
+.markdown-body > h1:first-child a:hover::after {
+  color: var(--berkeley-blue);
+  background: var(--california-gold);
+}
+
+/* The home page is already home, so it has no back button */
+.markdown-body:has(h1[align="center"]) > h1:first-child a::after {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .markdown-body > h1:first-child {
+    font-size: 15px;
+  }
+
+  .markdown-body > h1:first-child a::after {
+    content: "\2190  Projects";
+    padding: 3px 10px;
+    font-size: 12px;
+  }
+}
+
 /* Text and headings */
 .markdown-body h1,
 .markdown-body h2,
