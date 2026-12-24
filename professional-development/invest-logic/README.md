@@ -10,7 +10,24 @@
 
 **Results:** The result is a second live site, deployed separately on Render from the same codebase. Users pose an investment question, such as whether to buy an unprofitable growth company or put 10% of a portfolio into gold, and watch the investors argue it out. In a panel, each investor votes Invest or Don't Invest, the server counts the votes, and a neutral summary follows. Answers can be pitched at five reading levels, from an everyday saver to a formal investment-committee memo. The site runs on free OpenRouter models and states clearly that it is an AI simulation, not the investors' actual views, and not financial advice.
 
-**Implications:** Separating what a debate is about from how a debate runs turned a single-purpose legal reasoning tool into a reusable multi-agent debate platform. The same grounding, quote checks, and server-side vote counting carry over to any field where experts argue from documents, such as policy, medicine, or product strategy.
+**Implications:** Separating what a debate is about from how a debate runs turned a single-purpose legal reasoning tool into a reusable multi-agent debate platform. The same grounding, quote checks, and server-side vote counting carry over to any topic where people argue from documents, as the examples below show.
+
+## Beyond Investing: Any Debate Topic
+
+The core idea is to capture expert opinion through what experts have published. Their writings, such as letters, papers, speeches, and books, are collected and built into a search index, and that index becomes the speaker. One expert's writings create an individual persona that argues from that person's own words, and the combined writings of a like-minded group create a coalition that argues as a bloc. Because each argument draws on passages from the index, a debate stays anchored to what the experts actually wrote, not to what a model assumes they think.
+
+Investment is one template, and the engine is not tied to it. A new subject is mainly one module that defines its speakers, their prompts and documents, and its own wording, plus a way to load those documents into the search index. The debate formats, search, quote checks, vote counting, and web interface are reused without changes. Some subjects the same template could host:
+
+| Subject | Example question | Speakers | Grounded in |
+|---|---|---|---|
+| **Medicine** | Should this patient start a statin? | Physicians from different specialties | Clinical guidelines, trial results, and review articles |
+| **Religion** | What do different traditions teach about forgiveness? | Scholars of several faith traditions | Scripture, commentaries, and theological writings |
+| **Politics** | Should the federal minimum wage rise? | Lawmakers and commentators across the spectrum | Speeches, voting records, and policy papers |
+| **Philosophy** | Is it ever right to lie? | Thinkers such as Aristotle, Kant, and Mill | Their own works |
+| **Science** | Is a new drug target worth pursuing? | Researchers on opposite sides of an open question | Papers, preprints, and data reports |
+| **Product strategy** | Should we build this feature now? | Product, engineering, and finance leads | Roadmaps, user research, and financial reports |
+
+In every subject, each speaker can quote only passages that were actually retrieved, each argument links to its sources, and the server, not the model, counts the votes. That keeps debates on sensitive topics such as health, faith, and politics traceable to what each side actually wrote.
 
 <p align="center">
   <a href="https://invest-logic.onrender.com/">

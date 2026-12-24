@@ -47,7 +47,7 @@ and I measure them against honest baselines.</p>
 <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/invest-logic/"><img src="professional-development/invest-logic/live-app.png" width="100%" alt="Invest Logic app"></a>
 <h3><a href="https://peterliu973.github.io/datasci-portfolio/professional-development/invest-logic/">Invest Logic</a></h3>
 <p>AI versions of six famous investors, from Warren Buffett to Michael Burry, debate any investment question, each grounded in their own letters, essays, and interviews.</p>
-<p><b>Result:</b> A second live site built by turning the Court Logic engine into a platform where each debate subject is a template.</p>
+<p><b>Result:</b> A second live site built by turning the Court Logic engine into a template that can host debates on any topic, from medicine to religion to politics.</p>
 <p><code>Python</code> <code>LangGraph</code> <code>RAG</code> <code>FAISS</code> <code>Multi-Agent</code></p>
 <p><a href="https://invest-logic.onrender.com/">Live demo</a> · <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/invest-logic/">Project details</a> · <a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds210-spring26/code/#court-or-invest">Code</a></p>
 </td>
