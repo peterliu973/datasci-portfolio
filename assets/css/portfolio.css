@@ -218,8 +218,9 @@ body {
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
 }
 
-.markdown-body table.project-grid td > a:first-child {
+.markdown-body table.project-grid td > a {
   display: block;
+  margin-bottom: 14px;
 }
 
 .markdown-body table.project-grid img {
@@ -230,6 +231,7 @@ body {
   object-position: top center;
   box-sizing: border-box;
   background: #fff;
+  border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
 }
 
@@ -240,7 +242,7 @@ body {
 }
 
 .markdown-body table.project-grid h3 {
-  margin: 16px 20px 6px;
+  margin: 14px 20px 12px;
   font-size: 19px;
 }
 
