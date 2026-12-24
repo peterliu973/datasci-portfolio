@@ -1,0 +1,307 @@
+/* Dark theme with UC Berkeley colors for the GitHub Pages site.
+   Loaded after the Primer theme's stylesheet by _includes/head-custom.html. */
+
+:root {
+  color-scheme: dark;
+  --berkeley-blue: #002676;
+  --california-gold: #fdb515;
+  --gold-light: #ffd36b;
+  --founders-rock: #3b7ea1;
+  --bg: #0a1424;
+  --surface: #0f1d33;
+  --surface-alt: #13243f;
+  --border: #1f3557;
+  --text: #e4e9f2;
+  --muted: #a3afc4;
+}
+
+body {
+  overflow-x: hidden;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.container-lg {
+  max-width: 1080px;
+}
+
+.container-lg.my-5 {
+  margin-top: 0 !important;
+}
+
+.markdown-body {
+  color: var(--text);
+}
+
+/* Site title, turned into a Berkeley Blue header bar with a gold rule */
+.markdown-body > h1:first-child {
+  position: relative;
+  margin: 0 0 48px;
+  padding: 16px 0;
+  border: 0;
+  font-size: 20px;
+  letter-spacing: 0.02em;
+  background: var(--berkeley-blue);
+  box-shadow: 0 0 0 100vmax var(--berkeley-blue);
+  clip-path: inset(0 -100vmax);
+}
+
+.markdown-body > h1:first-child::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 100vw;
+  height: 3px;
+  transform: translateX(-50%);
+  background: var(--california-gold);
+}
+
+.markdown-body > h1:first-child a {
+  color: #fff;
+}
+
+.markdown-body > h1:first-child a:hover {
+  color: var(--california-gold);
+  text-decoration: none;
+}
+
+/* Text and headings */
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4 {
+  color: #fff;
+  border-bottom-color: var(--border);
+}
+
+.markdown-body h2 {
+  margin-top: 48px;
+  padding: 2px 0 2px 14px;
+  border-bottom: 0;
+  border-left: 4px solid var(--california-gold);
+}
+
+.markdown-body a {
+  color: var(--california-gold);
+}
+
+.markdown-body a:hover {
+  color: var(--gold-light);
+}
+
+.markdown-body hr {
+  height: 1px;
+  background: var(--border);
+}
+
+.markdown-body blockquote {
+  color: var(--muted);
+  border-left-color: var(--founders-rock);
+}
+
+.markdown-body em {
+  color: var(--muted);
+}
+
+/* Home page header */
+.markdown-body h1[align="center"] {
+  margin-top: 8px;
+  border-bottom: 0;
+  font-size: 46px;
+  letter-spacing: -0.01em;
+}
+
+.markdown-body h1[align="center"] + p {
+  color: var(--california-gold);
+  font-size: 17px;
+}
+
+/* Tables */
+.markdown-body table th,
+.markdown-body table td {
+  border-color: var(--border);
+}
+
+.markdown-body table tr {
+  background: var(--surface);
+  border-top-color: var(--border);
+}
+
+.markdown-body table tr:nth-child(2n) {
+  background: var(--surface-alt);
+}
+
+.markdown-body table th {
+  background: var(--berkeley-blue);
+  color: #fff;
+}
+
+/* A table right under a section heading spans the full width */
+@media (min-width: 768px) {
+  .markdown-body h2 + table {
+    display: table;
+    width: 100%;
+  }
+}
+
+/* Inline code and tags */
+.markdown-body code,
+.markdown-body tt {
+  background: rgba(59, 126, 161, 0.18);
+  color: #cfe3f0;
+}
+
+/* Code blocks */
+.markdown-body pre,
+.markdown-body .highlight pre {
+  background: #0d1a2e;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.markdown-body pre code {
+  background: transparent;
+  color: inherit;
+}
+
+.highlight .c, .highlight .c1, .highlight .cm, .highlight .cs, .highlight .cp { color: #8b98b0; }
+.highlight .k, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kt, .highlight .ow { color: #ff7b72; }
+.highlight .s, .highlight .s1, .highlight .s2, .highlight .sb, .highlight .sc, .highlight .sd, .highlight .se, .highlight .sh, .highlight .si, .highlight .sx { color: #a5d6ff; }
+.highlight .m, .highlight .mi, .highlight .mf, .highlight .mh, .highlight .il { color: #79c0ff; }
+.highlight .nb, .highlight .nf, .highlight .nc, .highlight .fm, .highlight .bp { color: #d2a8ff; }
+.highlight .na, .highlight .nt { color: #7ee787; }
+.highlight .nv, .highlight .vi, .highlight .vg { color: #ffa657; }
+.highlight .n, .highlight .nx, .highlight .o, .highlight .p, .highlight .w { color: var(--text); }
+.highlight .err { color: #ffa198; background: none; }
+
+/* Mermaid diagrams keep a light canvas so their labels stay readable */
+.mermaid-diagram {
+  margin-bottom: 16px;
+  padding: 16px;
+  overflow-x: auto;
+  background: #fff;
+  border-radius: 10px;
+}
+
+/* Project cards: two per row */
+.markdown-body table.project-grid {
+  display: table;
+  width: calc(100% + 36px);
+  max-width: none;
+  margin: 4px -18px 16px;
+  overflow: visible;
+  border-collapse: separate;
+  border-spacing: 18px;
+}
+
+.markdown-body table.project-grid tr,
+.markdown-body table.project-grid tr:nth-child(2n) {
+  background: transparent;
+  border: 0;
+}
+
+.markdown-body table.project-grid td {
+  width: 50%;
+  padding: 0 0 6px;
+  vertical-align: top;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.markdown-body table.project-grid td:hover {
+  border-color: var(--california-gold);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.markdown-body table.project-grid td > a:first-child {
+  display: block;
+}
+
+.markdown-body table.project-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top center;
+  box-sizing: border-box;
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+}
+
+.markdown-body table.project-grid img.contain {
+  object-fit: contain;
+  object-position: center;
+  background: #10213f;
+}
+
+.markdown-body table.project-grid h3 {
+  margin: 16px 20px 6px;
+  font-size: 19px;
+}
+
+.markdown-body table.project-grid h3 a {
+  color: #fff;
+}
+
+.markdown-body table.project-grid td:hover h3 a {
+  color: var(--california-gold);
+}
+
+.markdown-body table.project-grid p {
+  margin: 0 20px 10px;
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.55;
+}
+
+.markdown-body table.project-grid p b {
+  color: var(--california-gold);
+  font-weight: 600;
+}
+
+.markdown-body table.project-grid code {
+  display: inline-block;
+  margin: 0 4px 6px 0;
+  padding: 2px 10px;
+  font-family: inherit;
+  font-size: 12px;
+  color: #cfe3f0;
+  background: rgba(59, 126, 161, 0.2);
+  border: 1px solid rgba(59, 126, 161, 0.5);
+  border-radius: 999px;
+}
+
+.markdown-body table.project-grid p:last-child {
+  margin-top: 4px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* One card per row on narrow screens */
+@media (max-width: 767px) {
+  .markdown-body table.project-grid,
+  .markdown-body table.project-grid tbody,
+  .markdown-body table.project-grid tr,
+  .markdown-body table.project-grid td {
+    display: block;
+    width: auto;
+  }
+
+  .markdown-body table.project-grid {
+    margin: 4px 0 16px;
+    border-spacing: 0;
+  }
+
+  .markdown-body table.project-grid td {
+    margin-bottom: 18px;
+  }
+
+  .markdown-body h1[align="center"] {
+    font-size: 36px;
+  }
+}
