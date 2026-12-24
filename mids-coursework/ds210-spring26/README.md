@@ -1,33 +1,41 @@
-# Abstract - Court Logic
+# Court Logic: Multi-Agent AI Debate Platform
 
-Court-Logic is a multi-agent, retrieval-augmented AI system designed to simulate Supreme Court-style legal reasoning. The project addresses a core limitation of modern language models: while they generate fluent text, they often lack structured, evidence-based reasoning. Court-Logic tackles this by orchestrating a panel of AI agents that emulate justice-aligned perspectives, engaging in constrained, multi-round debate grounded in real legal precedent.
+**[Live App](https://court-logic.onrender.com/)** · **[Project Report](https://court-logic.onrender.com/report)** · **[Knowledge Graph](https://court-logic.onrender.com/knowledge-graph)**
 
-The system is built on a hybrid **Retrieval-Augmented Generation (RAG)** pipeline enhanced with a **GraphRAG knowledge graph (beta)**, enabling it to capture relationships across cases, doctrines, and judicial opinions. Its knowledge base is derived from CourtListener, ensuring that all generated arguments are anchored in authentic legal text. Outputs are structured to include debate rounds, final votes, and majority opinions, transforming the model from a text generator into an interpretable reasoning engine.
+## Abstract
 
-Evaluation is conducted on a 13-case benchmark from the 2024–2025 U.S. Supreme Court term using a multi-dimensional framework: **Outcome Accuracy**, **Ideology Alignment**, **Key-Point Coverage**, and **Realism Score (LLM-as-judge)**, alongside RAGAS retrieval metrics. Across 22 experimental runs, performance improved from 15% to 46.2% in outcome accuracy, with corresponding gains in reasoning quality. Notably, these improvements were driven by **RAG system optimization**—including chunking strategy, retrieval depth, and prompt design—rather than model scaling.
+**Background and Motivation:** Large language models write fluent text, but they often lack structured, evidence-based reasoning: they can state a conclusion without showing which sources support it. Legal reasoning makes this gap obvious, because a Supreme Court decision depends on precedent, on competing judicial philosophies, and on a clear vote. Court Logic began as a UC Berkeley MIDS capstone that asked whether a panel of AI agents, each grounded in real legal text, could reason more like a court than a single model does.
 
-Court-Logic demonstrates that effective AI for complex decision-making depends less on larger models and more on **how knowledge is structured, retrieved, and applied**. The project offers a scalable blueprint for building explainable, debate-driven AI systems capable of producing decision-grade reasoning in law and beyond.
+**Methodology:** Court Logic runs debates between AI speakers who are backed by passages from real documents, with links to the sources. Every debate uses one of three formats. In **Persona** debates, speakers follow a prompt and draw on any passage, found with BM25 keyword search. In **Individual** debates, each speaker relies only on their own writings, such as a justice's past opinions, found with FAISS semantic search over bge-small embeddings. In **Coalition** debates, two groups pool their writings and argue over several rounds, steered by a chair, in a LangGraph workflow (diagram below). Every debate first looks up background on its topic from Wikipedia and the news. The server, not the model, checks and counts the votes, and it removes quotation marks from any quote that does not appear in the retrieved passages, because models misquote. The same engine supports two subjects: **Court**, with Supreme Court justices and their 2021–2024 opinions, and **Invest**, with investors and their writings. It runs on OpenRouter's free models or AWS Bedrock, served by Flask and deployed on Render.
+
+**Results:** The capstone system was evaluated on a 13-case benchmark from the 2024–2025 Supreme Court term on **Outcome Accuracy**, **Ideology Alignment**, **Key-Point Coverage**, and **Realism** (scored by an LLM judge), alongside RAGAS retrieval metrics. Across 22 experiment runs, outcome accuracy rose from 15% to 46.2%, with matching gains in reasoning quality. The gains came from **optimizing the RAG system** (chunking strategy, retrieval depth, and prompt design) rather than from a larger model. The platform has since grown into a live web app with nine-justice panels, coalition debates, source-linked arguments, and podcast-style audio of a debate.
+
+**Implications:** Effective AI for complex decisions depends less on model size than on **how knowledge is structured, retrieved, and checked**. Grounding each speaker in their own documents, verifying quotes, and counting votes in code rather than in the model make the system's reasoning traceable. The design carries over to other domains, as the investment subject shows.
 
 <p align="center">
   <a href="https://court-logic.onrender.com/">
-    <img src="banner_ds210.jpg">
+    <img src="banner_ds210.jpg" alt="Court Logic live app">
   </a>
 </p>
 
-## Links
+<p align="center">
+  <em>The Court Logic app: pick a bench of AI justices and a debate format, then pose a legal question.</em>
+</p>
 
-- **[View the Live Application →](https://court-logic.onrender.com/)** — Experience Court-Logic in action
-- **[Visit the Project Site →](https://peterliu973.github.io/court-logic/)** — Overview, architecture, and setup for Court-Logic
-- **[Read the Full Project Report →](https://peterliu973.github.io/court-logic/ui/report.html)** — Detailed analysis and findings
-- **[Explore the Knowledge Graph →](https://court-logic.onrender.com/knowledge-graph)** — Interactive visualization of legal relationships and precedents
-- **[View the Source Code →](https://github.com/peterliu973/court-logic)** — Full code on GitHub
+<p align="center">
+  <img src="coalition_debate_graph.svg" alt="LangGraph steps of a coalition debate: open, speak (each coalition), next_round (while rounds are left), chair_vote, count_votes, close" width="620">
+</p>
+
+<p align="center">
+  <em>The LangGraph workflow behind a coalition debate. The chair opens after a Wikipedia and news lookup, the coalitions argue in rounds, the chair votes last, and the server counts the votes. Dashed arrows depend on who has spoken and which round it is.</em>
+</p>
 
 <p align="center">
   <a href="https://court-logic.onrender.com/knowledge-graph">
-    <img src="knowledge_graph.png" alt="GraphRAG Knowledge Graph Visualization">
+    <img src="knowledge_graph.png" alt="GraphRAG knowledge graph visualization">
   </a>
 </p>
 
 <p align="center">
-  <em>The GraphRAG knowledge graph maps relationships across Supreme Court cases, legal doctrines, and judicial opinions. This structured representation enables Court-Logic to ground its reasoning in authentic legal precedent and identify meaningful connections across cases.</em>
+  <em>The GraphRAG knowledge graph from the capstone maps relationships across Supreme Court cases, legal doctrines, and judicial opinions. <a href="https://court-logic.onrender.com/knowledge-graph">Explore it interactively</a>.</em>
 </p>
