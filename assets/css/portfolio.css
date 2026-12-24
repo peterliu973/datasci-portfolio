@@ -36,10 +36,10 @@ body {
 /* Site title, turned into a Berkeley Blue header bar with a gold rule */
 .markdown-body > h1:first-child {
   position: relative;
-  margin: 0 0 48px;
-  padding: 16px 0;
+  margin: 0 0 28px;
+  padding: 9px 0;
   border: 0;
-  font-size: 20px;
+  font-size: 16px;
   letter-spacing: 0.02em;
   background: var(--berkeley-blue);
   box-shadow: 0 0 0 100vmax var(--berkeley-blue);
@@ -73,8 +73,8 @@ body {
   right: 0;
   top: 50%;
   transform: translateY(-50%);
-  padding: 4px 14px;
-  font-size: 14px;
+  padding: 2px 12px;
+  font-size: 13px;
   font-weight: 600;
   letter-spacing: 0;
   color: var(--california-gold);
@@ -143,16 +143,16 @@ body {
 }
 
 /* Home page header */
+/* The header bar already shows the name, so the large name heading is hidden here.
+   GitHub's own README view has no header bar and still shows it. */
 .markdown-body h1[align="center"] {
-  margin-top: 8px;
-  border-bottom: 0;
-  font-size: 46px;
-  letter-spacing: -0.01em;
+  display: none;
 }
 
 .markdown-body h1[align="center"] + p {
+  margin-top: 4px;
   color: var(--california-gold);
-  font-size: 17px;
+  font-size: 19px;
 }
 
 /* Tables */
@@ -222,30 +222,41 @@ body {
   border-radius: 10px;
 }
 
-/* Project cards: two per row */
+/* Project cards: four per row on wide screens */
+.container-lg:has(table.project-grid) {
+  max-width: 1240px;
+}
+
 .markdown-body table.project-grid {
-  display: table;
-  width: calc(100% + 36px);
+  display: block;
+  width: 100%;
   max-width: none;
-  margin: 4px -18px 16px;
+  margin: 4px 0 16px;
   overflow: visible;
-  border-collapse: separate;
-  border-spacing: 18px;
+  border: 0;
+}
+
+.markdown-body table.project-grid tbody {
+  display: block;
 }
 
 .markdown-body table.project-grid tr,
 .markdown-body table.project-grid tr:nth-child(2n) {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
   background: transparent;
   border: 0;
 }
 
 .markdown-body table.project-grid td {
-  width: 50%;
-  padding: 0 0 6px;
-  vertical-align: top;
+  display: flex;
+  flex-direction: column;
+  width: auto;
+  padding: 0 0 4px;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 14px;
+  border-radius: 12px;
   overflow: hidden;
   transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
@@ -258,13 +269,13 @@ body {
 
 .markdown-body table.project-grid td > a {
   display: block;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 
 .markdown-body table.project-grid img {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 10;
   object-fit: cover;
   object-position: top center;
   box-sizing: border-box;
@@ -280,8 +291,9 @@ body {
 }
 
 .markdown-body table.project-grid h3 {
-  margin: 14px 20px 12px;
-  font-size: 19px;
+  margin: 12px 16px 10px;
+  font-size: 17px;
+  line-height: 1.3;
 }
 
 .markdown-body table.project-grid h3 a {
@@ -293,10 +305,10 @@ body {
 }
 
 .markdown-body table.project-grid p {
-  margin: 0 20px 10px;
+  margin: 0 16px 8px;
   color: var(--muted);
-  font-size: 14.5px;
-  line-height: 1.55;
+  font-size: 13.5px;
+  line-height: 1.5;
 }
 
 .markdown-body table.project-grid p b {
@@ -306,42 +318,39 @@ body {
 
 .markdown-body table.project-grid code {
   display: inline-block;
-  margin: 0 4px 6px 0;
-  padding: 2px 10px;
+  margin: 0 3px 5px 0;
+  padding: 1px 8px;
   font-family: inherit;
-  font-size: 12px;
+  font-size: 11px;
   color: #cfe3f0;
   background: rgba(59, 126, 161, 0.2);
   border: 1px solid rgba(59, 126, 161, 0.5);
   border-radius: 999px;
 }
 
+/* Links sit at the bottom so every card in a row lines up */
 .markdown-body table.project-grid p:last-child {
-  margin-top: 4px;
-  font-size: 14px;
+  margin-top: auto;
+  padding-top: 4px;
+  font-size: 13px;
   font-weight: 600;
 }
 
-/* One card per row on narrow screens */
-@media (max-width: 767px) {
-  .markdown-body table.project-grid,
-  .markdown-body table.project-grid tbody,
+/* Two cards per row on medium screens, one on phones */
+@media (max-width: 1000px) {
   .markdown-body table.project-grid tr,
-  .markdown-body table.project-grid td {
-    display: block;
-    width: auto;
+  .markdown-body table.project-grid tr:nth-child(2n) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .markdown-body table.project-grid tr,
+  .markdown-body table.project-grid tr:nth-child(2n) {
+    grid-template-columns: minmax(0, 1fr);
   }
 
-  .markdown-body table.project-grid {
-    margin: 4px 0 16px;
-    border-spacing: 0;
-  }
-
-  .markdown-body table.project-grid td {
-    margin-bottom: 18px;
-  }
-
-  .markdown-body h1[align="center"] {
-    font-size: 36px;
+  .markdown-body h1[align="center"] + p {
+    font-size: 15px;
   }
 }

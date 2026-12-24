@@ -9,23 +9,11 @@ and I measure them against honest baselines.</p>
 
 ---
 
-## Skills
-
-| Area | Skills |
-|---|---|
-| **Machine&nbsp;learning&nbsp;&&nbsp;statistics** | Forecasting, time series, Monte Carlo simulation, regression, ensemble methods, deep learning |
-| **AI & LLM systems** | RAG, GraphRAG, multi-agent systems, LLM-as-judge and RAGAS evaluation |
-| **Data engineering** | PySpark, Databricks (Medallion architecture), SQL, Neo4j |
-| **Apps & visualization** | Flask, Dash, Plotly, Databricks Lakeview |
-| **Languages** | Python, R, SQL, Cypher |
-
----
-
 ## Professional Projects
 
 <table class="project-grid">
 <tr>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 <h3><a href="https://peterliu973.github.io/datasci-portfolio/professional-development/nfl-playoff-chance/">NFL Playoff Odds</a></h3>
 <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/nfl-playoff-chance/"><img src="professional-development/nfl-playoff-chance/league-view.png" width="100%" alt="NFL Playoff Odds app"></a>
 <p>A live web app that simulates the rest of the NFL season thousands of times to estimate every team's playoff, division, and #1-seed odds, blending betting lines, team ratings, Elo, and weather.</p>
@@ -33,7 +21,7 @@ and I measure them against honest baselines.</p>
 <p><code>Python</code> <code>Monte Carlo</code> <code>Ridge Regression</code> <code>Elo</code> <code>Flask</code></p>
 <p><a href="https://nfl-playoff-chance.onrender.com/">Live demo</a> · <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/nfl-playoff-chance/">Project details</a> · <a href="https://github.com/peterliu973/nfl-playoff-chance">Code</a></p>
 </td>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 <h3><a href="https://peterliu973.github.io/datasci-portfolio/professional-development/nba-sportsbet/">NBA Sports Betting Model</a></h3>
 <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/nba-sportsbet/"><img src="professional-development/nba-sportsbet/live-app.png" width="100%" alt="NBA Sports Betting Model web page"></a>
 <p>Benchmarks a leak-free NBA win-probability model, built on Elo and a logistic regression on rest and home court, against Vegas, turning its probabilities into moneylines and point spreads.</p>
@@ -41,9 +29,7 @@ and I measure them against honest baselines.</p>
 <p><code>Python</code> <code>nba_api</code> <code>Elo</code> <code>Logistic Regression</code> <code>scikit-learn</code></p>
 <p><a href="https://peterliu973.github.io/nba-sportsbet/web/">Live demo</a> · <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/nba-sportsbet/">Project details</a> · <a href="https://github.com/peterliu973/nba-sportsbet">Code</a></p>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 <h3><a href="https://peterliu973.github.io/datasci-portfolio/professional-development/invest-logic/">Invest Logic</a></h3>
 <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/invest-logic/"><img src="professional-development/invest-logic/live-app.png" width="100%" alt="Invest Logic app"></a>
 <p>AI versions of six famous investors, from Warren Buffett to Michael Burry, debate any investment question, each grounded in their own letters, essays, and interviews.</p>
@@ -51,7 +37,7 @@ and I measure them against honest baselines.</p>
 <p><code>Python</code> <code>LangGraph</code> <code>RAG</code> <code>FAISS</code> <code>Multi-Agent</code></p>
 <p><a href="https://invest-logic.onrender.com/">Live demo</a> · <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/invest-logic/">Project details</a> · <a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds210-spring26/code/#court-or-invest">Code</a></p>
 </td>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 <h3><a href="https://peterliu973.github.io/datasci-portfolio/professional-development/ca-gov-analysis/">CA Water Risk Prioritization</a></h3>
 <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/ca-gov-analysis/"><img src="professional-development/ca-gov-analysis/dashboard.png" width="100%" alt="CA Water Risk dashboard"></a>
 <p>An end-to-end Databricks pipeline that turns fragmented enforcement records into a facility risk ranking for California water regulators, using LLMs to read enforcement narratives and a Random Forest to predict risk.</p>
@@ -68,7 +54,7 @@ and I measure them against honest baselines.</p>
 
 <table class="project-grid">
 <tr>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 <h3><a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds210-spring26/">Court Logic</a></h3>
 <a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds210-spring26/"><img src="mids-coursework/ds210-spring26/banner_ds210.jpg" width="100%" alt="Court Logic app"></a>
 <p>AI justices debate a legal question in rounds, each grounded in passages from real opinions with source links. The server verifies quotes and counts the votes.</p>
@@ -76,7 +62,7 @@ and I measure them against honest baselines.</p>
 <p><code>Python</code> <code>LangGraph</code> <code>RAG</code> <code>FAISS</code> <code>Multi-Agent</code></p>
 <p><a href="https://www.court-logic.com">Live demo</a> · <a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds210-spring26/">Project details</a> · <a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds210-spring26/code/">Code</a></p>
 </td>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 <h3><a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds261-spring26/">Delaydar</a></h3>
 <a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds261-spring26/"><img src="mids-coursework/ds261-spring26/banner_ds261.jpg" width="100%" alt="Delaydar delay drivers" class="contain"></a>
 <p>Predicts whether a flight will leave 15+ minutes late using only data available two hours before departure, with distributed feature engineering on 25M+ flight records.</p>
@@ -84,9 +70,7 @@ and I measure them against honest baselines.</p>
 <p><code>Python</code> <code>PySpark</code> <code>XGBoost</code> <code>Transformers</code></p>
 <p><a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds261-spring26/">Project details</a></p>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 <h3><a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds267-fall25/">Multi-Persona RAG System</a></h3>
 <a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds267-fall25/"><img src="mids-coursework/ds267-fall25/banner_ds267.jpg" width="100%" alt="RAG evaluation charts"></a>
 <p>One knowledge base serving two very different audiences, research engineers and marketing staff, each through its own RAG endpoint and template.</p>
@@ -94,7 +78,7 @@ and I measure them against honest baselines.</p>
 <p><code>Python</code> <code>LangChain</code> <code>RAGAS</code> <code>LLM-as-Judge</code></p>
 <p><a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds267-fall25/">Project details</a></p>
 </td>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 <h3><a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds205-spring25/">Tariffs & Trade Networks</a></h3>
 <a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds205-spring25/"><img src="mids-coursework/ds205-spring25/banner_ds205.jpg" width="100%" alt="Trade network graph"></a>
 <p>Graph analysis of how tariffs reshape global trade, built in Neo4j on UN Comtrade data with PageRank, betweenness centrality, community detection, and shortest paths.</p>
@@ -114,3 +98,15 @@ and I measure them against honest baselines.</p>
 | **[Video&nbsp;Game&nbsp;Engagement](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds203-spring25/)** | Regression on 97,000+ Steam games to find what drives playtime | R, OLS |
 | **[Cart&nbsp;Abandonment&nbsp;Prediction](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds207-summer25/)** | Purchase prediction on heavily imbalanced session data; tuned Random Forest reached F1 0.86 | Python, Random Forest, DNN |
 | **[County&nbsp;Health&nbsp;&&nbsp;Voting&nbsp;Patterns](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds200-fall24/)** | Exploratory analysis of county health measures and election results | Python, Plotly, Dash |
+
+---
+
+## Skills
+
+| Area | Skills |
+|---|---|
+| **Machine&nbsp;learning&nbsp;&&nbsp;statistics** | Forecasting, time series, Monte Carlo simulation, regression, ensemble methods, deep learning |
+| **AI & LLM systems** | RAG, GraphRAG, multi-agent systems, LLM-as-judge and RAGAS evaluation |
+| **Data engineering** | PySpark, Databricks (Medallion architecture), SQL, Neo4j |
+| **Apps & visualization** | Flask, Dash, Plotly, Databricks Lakeview |
+| **Languages** | Python, R, SQL, Cypher |
