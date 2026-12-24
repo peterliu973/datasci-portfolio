@@ -1,15 +1,11 @@
-<div align="center">
+<h1 align="center">Peter Liu</h1>
 
-# Peter Liu
+<p align="center"><b>Data Scientist · Machine Learning &amp; AI Engineer · UC Berkeley MIDS</b></p>
 
-**Data Scientist · Machine Learning & AI Engineer · UC Berkeley MIDS**
+<p align="center">I build forecasting models, LLM and multi-agent systems, and end-to-end data pipelines,<br>
+and I measure them against honest baselines.</p>
 
-I build forecasting models, LLM and multi-agent systems, and end-to-end data pipelines,<br>
-and I measure them against honest baselines.
-
-[LinkedIn](https://linkedin.com/in/peter-liu-8385015/) · [GitHub](https://github.com/peterliu973) · [peterliu88@gmail.com](mailto:peterliu88@gmail.com)
-
-</div>
+<p align="center"><a href="https://linkedin.com/in/peter-liu-8385015/">LinkedIn</a> · <a href="https://github.com/peterliu973">GitHub</a> · <a href="mailto:peterliu88@gmail.com">peterliu88@gmail.com</a></p>
 
 ---
 
