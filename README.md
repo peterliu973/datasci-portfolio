@@ -1,35 +1,121 @@
-# 👋 Hi, I'm Peter Liu!
+<div align="center">
 
-Welcome to my Data Science Portfolio!
-Here you’ll find a collection of projects that reflect my passion for data-driven discovery, analytics, and real-world problem-solving.
+# Peter Liu
 
----
+**Data Scientist · Machine Learning & AI Engineer · UC Berkeley MIDS**
 
-## 🚀 Featured Projects
+I build forecasting models, LLM and multi-agent systems, and end-to-end data pipelines,<br>
+and I measure them against honest baselines.
 
-| Project | Topic | Description | Link | 🛠️ Tech Stack |
-|---------|-------|-------------|------|------------|
-| **1. NFL Playoff Odds** | Monte Carlo Simulation | A live web app that simulates the remaining NFL season thousands of times to estimate each team's chance of making the playoffs, winning the division, or earning the #1 seed. Blends betting lines, ridge-regression offense/defense ratings, Elo, and weather effects, applies official seeding and tiebreaker rules, supports "what if" game locks, and replays past weeks with Brier score and log-loss scorecards. | [View](https://peterliu973.github.io/datasci-portfolio/professional-development/nfl-playoff-chance/) · [Live App](https://nfl-playoff-chance.onrender.com/) | 🐍 Python, 🎲 Monte Carlo, 📐 Ridge Regression, 🏈 Elo, 🌐 Flask |
-| **2. NBA Sports Betting Model** | Sports Forecasting vs. Betting Markets | Benchmarks a leak-free NBA win-probability model against Vegas betting lines. Combines Elo ratings with logistic regression on rest and home court, evaluates it with a 13-season walk-forward backtest (15,668 games), converts probabilities into moneylines and point spreads, and analyzes where the model falls short of the market, such as end-of-season rest and roster changes. | [View](https://peterliu973.github.io/datasci-portfolio/professional-development/nba-sportsbet/) · [Live App](https://peterliu973.github.io/nba-sportsbet/web/) | 🐍 Python, 🏀 nba_api, 📈 Elo, 📐 Logistic Regression, 🔬 scikit-learn |
-| **3. CA Water Risk Prioritization** | End-to-End Analytics Pipeline | A production-grade analytics pipeline that transforms fragmented enforcement data into an actionable facility risk ranking system. Uses Databricks Medallion architecture with LLM-enriched narrative analysis and Random Forest classification to deliver an interactive dashboard, risk data mart, and predictive model for quarterly regulatory prioritization. | [View](https://peterliu973.github.io/datasci-portfolio/professional-development/ca-gov-analysis/) | 🐍 Python, 🧱 Databricks, 🧠 LLM, 🌳 Random Forest, 📊 Lakeview |
-| **4. Court Logic** | Multi-Agent Legal Reasoning | A multi-agent RAG system simulating Supreme Court-style reasoning, orchestrating AI justices in debate grounded in legal precedent and real case law from CourtListener. | [View](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds210-spring26/) · [Live App](https://court-logic.onrender.com/) | 🐍 Python, 🔗 LangChain, 🕸️ GraphRAG, 🧠 LLM |
-| **5. Delaydar** | Flight Delay Prediction | Predicting flight delays 15+ minutes using distributed machine learning on 25M+ flight records, integrating weather signals, network features, and cascading delay effects with transformer-based models. | [View](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds261-spring26/) | 🐍 Python, 🔗 PySpark, 🧠 Transformers, 📊 XGBoost |
-| **6. Multi-Persona RAG System** | Multi-Persona RAG System | Developing a Retrieval-Augmented Generation (RAG) system capable of handling multi-persona dialogues for advanced conversational AI. | [View](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds267-fall25/) | 🐍 Python, 🔗 LangChain, 🧠 RAGAS, ⚖️ LLM as a Judge |
-| **7. Marathon Time Series Analysis** | Structural Breaks in Time Series Data | Detecting and interpreting structural breaks in marathon performance data using time series analysis methods. | [View](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds271-fall25/) | 🐍 Python, 📈 Statsmodels, 📊 Matplotlib |
-| **8. Video Game Engagement** | Regression Analysis | Measuring and modeling player engagement, retention, and satisfaction in video games through behavioral data analysis. | [View](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds203-spring25/) | ®️ R, 📐 Linear Regression |
-| **9. Cart Abandonment Prediction** | Churn Prediction | Building predictive models to understand and mitigate online shopping cart abandonment, driving e-commerce optimization. | [View](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds207-summer25/) | 🐍 Python, 🌳 Random Forest, 🧠 DNN |
-| **10. Interest Rate Policy Time Series Analysis** | Time Series Analysis | The research analyzed the Fed's interest rate policy via the Taylor Rule and models, finding OLS and VAR generalized best. | [View](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds271-fall25/lab_2.html) | ®️ R, 📈 OLS, ARIMA, VAR, ECM |
-| **11. Tariffs & Trade Networks** | Graph Databases | Exploring the impact of Trump-era tariffs on global trade using advanced graph database techniques and network analysis. | [View](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds205-spring25/) | 🐍 Python, 🕸️ Neo4j, 🔗 Cypher |
-| **12. County Health & Voting Patterns** | EDA / Data Viz | Analyzing the relationship between county health metrics and voting trends to uncover connections between public health and political behavior. | [View](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds200-fall24/) | 🐍 Python, 🎨 Plotly, 🖥️ Dash, 📊 Seaborn |
+[LinkedIn](https://linkedin.com/in/peter-liu-8385015/) · [GitHub](https://github.com/peterliu973) · [peterliu88@gmail.com](mailto:peterliu88@gmail.com)
+
+</div>
 
 ---
 
-## 📫 Connect With Me
+## Skills
 
-- 📧 Email: pliu27@berkeley.edu
-- 💼 [LinkedIn](https://linkedin.com/in/peter-liu-8385015/)
-- 🐙 [GitHub](https://github.com/peterliu973/datasci-portfolio)
+| Area | Skills |
+|---|---|
+| **Machine&nbsp;learning&nbsp;&&nbsp;statistics** | Forecasting, time series, Monte Carlo simulation, regression, ensemble methods, deep learning |
+| **AI & LLM systems** | RAG, GraphRAG, multi-agent systems, LLM-as-judge and RAGAS evaluation |
+| **Data engineering** | PySpark, Databricks (Medallion architecture), SQL, Neo4j |
+| **Apps & visualization** | Flask, Dash, Plotly, Databricks Lakeview |
+| **Languages** | Python, R, SQL, Cypher |
 
 ---
 
-*Thank you for visiting my portfolio! Feel free to explore the projects above, open issues, or connect for collaboration opportunities.*
+## Professional Projects
+
+<table>
+<tr>
+<td width="300" valign="top">
+<a href="https://peterliu973.github.io/datasci-portfolio/professional-development/nfl-playoff-chance/"><img src="professional-development/nfl-playoff-chance/league-view.png" width="280" alt="NFL Playoff Odds app"></a>
+</td>
+<td valign="top">
+<h3><a href="https://peterliu973.github.io/datasci-portfolio/professional-development/nfl-playoff-chance/">NFL Playoff Odds</a></h3>
+<p>A live web app that simulates the rest of the NFL season thousands of times to estimate each team's chance of making the playoffs, winning its division, or earning the #1 seed. It blends betting lines, ridge-regression team ratings, Elo, and weather, and applies the official tiebreaker rules.</p>
+<p><b>Result:</b> Replays any week since 2021 with no look-ahead and scores its forecasts with Brier score and log loss.</p>
+<p><code>Python</code> <code>Monte Carlo</code> <code>Ridge Regression</code> <code>Elo</code> <code>Flask</code></p>
+<p><a href="https://nfl-playoff-chance.onrender.com/">Live demo</a> · <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/nfl-playoff-chance/">Project details</a> · <a href="https://github.com/peterliu973/nfl-playoff-chance">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="300" valign="top">
+<a href="https://peterliu973.github.io/datasci-portfolio/professional-development/nba-sportsbet/"><img src="professional-development/nba-sportsbet/live-app.png" width="280" alt="NBA Sports Betting Model web page"></a>
+</td>
+<td valign="top">
+<h3><a href="https://peterliu973.github.io/datasci-portfolio/professional-development/nba-sportsbet/">NBA Sports Betting Model</a></h3>
+<p>Benchmarks a leak-free NBA win-probability model against Vegas betting lines. Elo ratings and a logistic regression on rest and home court produce probabilities, which are turned into moneylines and point spreads and compared game by game with the market.</p>
+<p><b>Result:</b> Within 0.02 log loss of the market over a 13-season, 15,668-game walk-forward backtest. Adding official NBA injury reports closes 39% of the remaining gap.</p>
+<p><code>Python</code> <code>nba_api</code> <code>Elo</code> <code>Logistic Regression</code> <code>scikit-learn</code></p>
+<p><a href="https://peterliu973.github.io/nba-sportsbet/web/">Live demo</a> · <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/nba-sportsbet/">Project details</a> · <a href="https://github.com/peterliu973/nba-sportsbet">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="300" valign="top">
+<a href="https://peterliu973.github.io/datasci-portfolio/professional-development/ca-gov-analysis/"><img src="professional-development/ca-gov-analysis/dashboard.png" width="280" alt="CA Water Risk dashboard"></a>
+</td>
+<td valign="top">
+<h3><a href="https://peterliu973.github.io/datasci-portfolio/professional-development/ca-gov-analysis/">CA Water Risk Prioritization</a></h3>
+<p>An end-to-end analytics pipeline that turns fragmented enforcement records into a facility risk ranking for California water regulators. Built on a Databricks Medallion architecture, it uses LLMs to extract severity signals from enforcement narratives and a Random Forest to predict risk.</p>
+<p><b>Result:</b> Runs end to end in 5–7 minutes and delivers an interactive dashboard, a risk data mart, and an explainable model for quarterly prioritization.</p>
+<p><code>Python</code> <code>Databricks</code> <code>LLM</code> <code>Random Forest</code> <code>Lakeview</code></p>
+<p><a href="https://peterliu973.github.io/datasci-portfolio/professional-development/ca-gov-analysis/">Project details</a></p>
+</td>
+</tr>
+</table>
+
+---
+
+## Graduate Projects · UC Berkeley MIDS
+
+<table>
+<tr>
+<td width="300" valign="top">
+<a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds210-spring26/"><img src="mids-coursework/ds210-spring26/banner_ds210.jpg" width="280" alt="Court Logic app"></a>
+</td>
+<td valign="top">
+<h3><a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds210-spring26/">Court Logic</a></h3>
+<p>A multi-agent RAG system that simulates Supreme Court reasoning: AI justices debate in rounds, grounded in real case law from CourtListener and a GraphRAG knowledge graph, and produce votes and majority opinions.</p>
+<p><b>Result:</b> Outcome accuracy rose from 15% to 46.2% on a 13-case 2024–25 Supreme Court benchmark across 22 experiment runs, driven by retrieval and prompt optimization rather than a larger model.</p>
+<p><code>Python</code> <code>LangChain</code> <code>GraphRAG</code> <code>Multi-Agent</code> <code>LLM</code></p>
+<p><a href="https://court-logic.onrender.com/">Live demo</a> · <a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds210-spring26/">Project details</a> · <a href="https://github.com/peterliu973/court-logic">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="300" valign="top">
+<a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds261-spring26/"><img src="mids-coursework/ds261-spring26/banner_ds261.jpg" width="280" alt="Delaydar delay drivers"></a>
+</td>
+<td valign="top">
+<h3><a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds261-spring26/">Delaydar</a></h3>
+<p>Predicts whether a flight will leave 15+ minutes late, using only information available two hours before departure. Distributed feature engineering on 25M+ flight records combines weather, aircraft history, airport congestion, and network effects.</p>
+<p><b>Result:</b> XGBoost was the best production model on F2 score. Delay propagation and congestion predicted delays better than weather did.</p>
+<p><code>Python</code> <code>PySpark</code> <code>XGBoost</code> <code>Transformers</code></p>
+<p><a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds261-spring26/">Project details</a></p>
+</td>
+</tr>
+<tr>
+<td width="300" valign="top">
+<a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds267-fall25/"><img src="mids-coursework/ds267-fall25/banner_ds267.jpg" width="280" alt="RAG evaluation charts"></a>
+</td>
+<td valign="top">
+<h3><a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds267-fall25/">Multi-Persona RAG System</a></h3>
+<p>One knowledge base serving two very different audiences: research engineers who need technical precision and marketing staff who need ready-to-use content, each through its own RAG endpoint and template.</p>
+<p><b>Result:</b> Tuned chunk size, retrieval depth, and prompts separately for each persona, evaluated with RAGAS and an LLM judge.</p>
+<p><code>Python</code> <code>LangChain</code> <code>RAGAS</code> <code>LLM-as-Judge</code></p>
+<p><a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds267-fall25/">Project details</a></p>
+</td>
+</tr>
+</table>
+
+### More Graduate Work
+
+| Project | Focus | Tools |
+|---|---|---|
+| **[Marathon&nbsp;Structural&nbsp;Breaks](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds271-fall25/)** | Detected the 1976 NYC Marathon course change as a structural break in finish times (Zivot-Andrews test) | Python, Statsmodels |
+| **[Fed&nbsp;Interest&nbsp;Rate&nbsp;Policy](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds271-fall25/lab_2.html)** | Estimated the Taylor Rule on quarterly U.S. data; OLS and VAR generalized best | R, ARIMA, VAR, ECM |
+| **[Video&nbsp;Game&nbsp;Engagement](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds203-spring25/)** | Regression on 97,000+ Steam games to find what drives playtime | R, OLS |
+| **[Cart&nbsp;Abandonment&nbsp;Prediction](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds207-summer25/)** | Purchase prediction on heavily imbalanced session data; tuned Random Forest reached F1 0.86 | Python, Random Forest, DNN |
+| **[Tariffs&nbsp;&&nbsp;Trade&nbsp;Networks](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds205-spring25/)** | Graph analysis of tariff effects on global trade with PageRank, community detection, and shortest paths | Python, Neo4j, Cypher |
+| **[County&nbsp;Health&nbsp;&&nbsp;Voting&nbsp;Patterns](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds200-fall24/)** | Exploratory analysis of county health measures and election results | Python, Plotly, Dash |
