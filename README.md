@@ -76,7 +76,7 @@ and I measure them against honest baselines.</p>
 <p>A multi-agent debate platform where AI justices argue a legal question in rounds, each grounded in passages from real opinions with links to the sources. Three formats range from prompted personas to LangGraph coalition debates, and the server verifies quotes and counts the votes.</p>
 <p><b>Result:</b> Outcome accuracy rose from 15% to 46.2% on a 13-case 2024–25 Supreme Court benchmark across 22 experiment runs, driven by retrieval and prompt optimization rather than a larger model.</p>
 <p><code>Python</code> <code>LangGraph</code> <code>RAG</code> <code>FAISS</code> <code>Multi-Agent</code> <code>Flask</code></p>
-<p><a href="https://court-logic.onrender.com/">Live demo</a> · <a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds210-spring26/">Project details</a></p>
+<p><a href="https://www.court-logic.com">Live demo</a> · <a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds210-spring26/">Project details</a> · <a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds210-spring26/code/">Code</a></p>
 </td>
 </tr>
 <tr>

@@ -1,6 +1,6 @@
 # Court Logic: Multi-Agent AI Debate Platform
 
-**[Live App](https://court-logic.onrender.com/)** · **[Project Report](https://court-logic.onrender.com/report)** · **[Knowledge Graph](https://court-logic.onrender.com/knowledge-graph)**
+**[Live App](https://www.court-logic.com)** · **[Project Report](https://www.court-logic.com/report)** · **[Knowledge Graph](https://www.court-logic.com/knowledge-graph)** · **[Code](https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds210-spring26/code/)**
 
 ## Abstract
 
@@ -13,7 +13,7 @@
 **Implications:** Effective AI for complex decisions depends less on model size than on **how knowledge is structured, retrieved, and checked**. Grounding each speaker in their own documents, verifying quotes, and counting votes in code rather than in the model make the system's reasoning traceable. The design carries over to other domains, as the investment subject shows.
 
 <p align="center">
-  <a href="https://court-logic.onrender.com/">
+  <a href="https://www.court-logic.com">
     <img src="banner_ds210.jpg" alt="Court Logic live app">
   </a>
 </p>
@@ -31,11 +31,11 @@
 </p>
 
 <p align="center">
-  <a href="https://court-logic.onrender.com/knowledge-graph">
+  <a href="https://www.court-logic.com/knowledge-graph">
     <img src="knowledge_graph.png" alt="GraphRAG knowledge graph visualization">
   </a>
 </p>
 
 <p align="center">
-  <em>The GraphRAG knowledge graph from the capstone maps relationships across Supreme Court cases, legal doctrines, and judicial opinions. <a href="https://court-logic.onrender.com/knowledge-graph">Explore it interactively</a>.</em>
+  <em>The GraphRAG knowledge graph from the capstone maps relationships across Supreme Court cases, legal doctrines, and judicial opinions. <a href="https://www.court-logic.com/knowledge-graph">Explore it interactively</a>.</em>
 </p>
