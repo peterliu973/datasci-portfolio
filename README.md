@@ -13,7 +13,7 @@ and I measure them against honest baselines.</p>
 
 <table class="project-grid">
 <tr>
-<td width="25%" valign="top">
+<td width="20%" valign="top">
 <h3><a href="https://peterliu973.github.io/datasci-portfolio/professional-development/nfl-playoff-chance/">NFL Playoff Odds</a></h3>
 <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/nfl-playoff-chance/"><img src="professional-development/nfl-playoff-chance/league-view.png" width="100%" alt="NFL Playoff Odds app"></a>
 <p>A live web app that simulates the rest of the NFL season thousands of times to estimate every team's playoff, division, and #1-seed odds, blending betting lines, team ratings, Elo, and weather.</p>
@@ -21,7 +21,7 @@ and I measure them against honest baselines.</p>
 <p><code>Python</code> <code>Monte Carlo</code> <code>Ridge Regression</code> <code>Elo</code> <code>Flask</code></p>
 <p><a href="https://nfl-playoff-chance.onrender.com/">Live demo</a> · <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/nfl-playoff-chance/">Project details</a> · <a href="https://github.com/peterliu973/nfl-playoff-chance">Code</a></p>
 </td>
-<td width="25%" valign="top">
+<td width="20%" valign="top">
 <h3><a href="https://peterliu973.github.io/datasci-portfolio/professional-development/nba-sportsbet/">NBA Sports Betting Model</a></h3>
 <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/nba-sportsbet/"><img src="professional-development/nba-sportsbet/live-app.png" width="100%" alt="NBA Sports Betting Model web page"></a>
 <p>Benchmarks a leak-free NBA win-probability model, built on Elo and a logistic regression on rest and home court, against Vegas, turning its probabilities into moneylines and point spreads.</p>
@@ -29,7 +29,7 @@ and I measure them against honest baselines.</p>
 <p><code>Python</code> <code>nba_api</code> <code>Elo</code> <code>Logistic Regression</code> <code>scikit-learn</code></p>
 <p><a href="https://peterliu973.github.io/nba-sportsbet/web/">Live demo</a> · <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/nba-sportsbet/">Project details</a> · <a href="https://github.com/peterliu973/nba-sportsbet">Code</a></p>
 </td>
-<td width="25%" valign="top">
+<td width="20%" valign="top">
 <h3><a href="https://peterliu973.github.io/datasci-portfolio/professional-development/invest-logic/">Invest Logic</a></h3>
 <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/invest-logic/"><img src="professional-development/invest-logic/live-app.png" width="100%" alt="Invest Logic app"></a>
 <p>AI versions of six famous investors, from Warren Buffett to Michael Burry, debate any investment question, each grounded in their own letters, essays, and interviews.</p>
@@ -37,13 +37,21 @@ and I measure them against honest baselines.</p>
 <p><code>Python</code> <code>LangGraph</code> <code>RAG</code> <code>FAISS</code> <code>Multi-Agent</code></p>
 <p><a href="https://invest-logic.onrender.com/">Live demo</a> · <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/invest-logic/">Project details</a> · <a href="https://peterliu973.github.io/datasci-portfolio/mids-coursework/ds210-spring26/code/#court-or-invest">Code</a></p>
 </td>
-<td width="25%" valign="top">
+<td width="20%" valign="top">
 <h3><a href="https://peterliu973.github.io/datasci-portfolio/professional-development/ca-gov-analysis/">CA Water Risk Prioritization</a></h3>
 <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/ca-gov-analysis/"><img src="professional-development/ca-gov-analysis/dashboard.png" width="100%" alt="CA Water Risk dashboard"></a>
 <p>An end-to-end Databricks pipeline that turns fragmented enforcement records into a facility risk ranking for California water regulators, using LLMs to read enforcement narratives and a Random Forest to predict risk.</p>
 <p><b>Result:</b> Runs in 5–7 minutes and delivers a dashboard, a risk data mart, and an explainable model.</p>
 <p><code>Python</code> <code>Databricks</code> <code>LLM</code> <code>Random Forest</code> <code>Lakeview</code></p>
 <p><a href="https://peterliu973.github.io/datasci-portfolio/professional-development/ca-gov-analysis/">Project details</a></p>
+</td>
+<td width="20%" valign="top">
+<h3><a href="https://peterliu973.github.io/datasci-portfolio/professional-development/arduino-cave-flyer/">Arduino Cave Flyer</a></h3>
+<a href="https://peterliu973.github.io/datasci-portfolio/professional-development/arduino-cave-flyer/"><img src="professional-development/arduino-cave-flyer/trained.png" width="100%" alt="Arduino results screen: 110 of 110 gates"></a>
+<p>A cave game on an Arduino Uno, flown by moving your hand over a light sensor. A tiny neural network learns to fly by watching you, training on the board itself.</p>
+<p><b>Result:</b> A 37-weight network that went from 68 to all 110 gates after learning from human runs.</p>
+<p><code>C++</code> <code>Arduino</code> <code>Neural Network</code> <code>Imitation Learning</code></p>
+<p><a href="https://youtu.be/k4JVx-6uTFk">Video</a> · <a href="https://peterliu973.github.io/datasci-portfolio/professional-development/arduino-cave-flyer/">Project details</a> · <a href="https://github.com/peterliu973/arduino-projects">Code</a></p>
 </td>
 </tr>
 </table>
